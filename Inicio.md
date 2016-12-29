@@ -1,6 +1,6 @@
 # CoDigAR
 
-"**Co**lorimetría **Dig**ital de **A**rte **R**upestre" / **AR**gentina.
+"**Co**lorimetría **Dig**ital de **A**rte **R**upestre / **AR**gentina".
 
 | Acerca de CoDigAR | Acerca del equipo  | Guía de instalación y uso | Documentación técnica |
 |:--------:|:--------:|:--------:|:--------:|
